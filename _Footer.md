@@ -1,3 +1,5 @@
-Alex Edwin Velez
-Marco Antonio Giraldo
-Diego Andres Araque
+##### Alex Edwin Velez
+
+##### Marco Antonio Giraldo
+
+##### Diego Andres Araque
